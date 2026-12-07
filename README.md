@@ -2,7 +2,7 @@
 
 面向 macOS 的共享翻译 Swift Package，最低部署目标为 macOS 14，Swift 工具链要求 6.0。Apple 的本机翻译 API 需要 macOS 15，调用方应保留系统可用性判断。
 
-- `KirkTranslation` 提供 ChatGPT 授权、OpenAI 兼容翻译、系统翻译适配及句段配对，并支持通过相同授权发送显式构造的 PNG 分析请求。网络阶段通过回调提供给宿主。
+- `KirkTranslation` 提供 ChatGPT 授权、OpenAI 兼容翻译、本机 Antigravity CLI (`agy`) 翻译、系统翻译适配及句段配对，并支持发送显式构造的 PNG 分析请求。网络阶段通过回调提供给宿主。
 - `KirkTranslationUI` 提供源自 Screenshot 的上下排列的原文与译文组件。两侧支持选中与复制，悬停时联动高亮。传入原文编辑回调即可粘贴或修改原文。原文变更后，由宿主使旧译文和配对失效。
 - 宿主注入本地化标题和复制文案，管理窗口、选区、权限、主按钮和翻译触发时机。使用 `ImageAnalysis` 时，由宿主决定提示词、取得用户发送确认并提供 PNG；共享包负责验证输入大小及构造供应商请求。
 
